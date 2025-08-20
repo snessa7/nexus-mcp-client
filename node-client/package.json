@@ -1,0 +1,21 @@
+{
+  "name": "mcp-client-node",
+  "version": "1.0.0",
+  "description": "Node.js MCP client for Seth's MCP system",
+  "main": "client.js",
+  "type": "module",
+  "scripts": {
+    "start": "node client.js",
+    "dev": "node --inspect client.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.2",
+    "commander": "^11.0.0",
+    "chalk": "^5.0.0",
+    "inquirer": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}
